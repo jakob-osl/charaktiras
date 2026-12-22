@@ -1,0 +1,501 @@
+country,competency,rated_count,low_count,mid_count,high_count,high_pct,high_gap_vs_pool_pp
+Afghanistan,ai_literacy_band,1008,90,892,26,2.58,-1.53
+Afghanistan,collaboration_band,1008,0,123,885,87.8,-3.77
+Afghanistan,critical_thinking_band,1008,0,236,772,76.59,-6.61
+Afghanistan,digital_literacy_band,1008,0,305,703,69.74,-19.79
+Afghanistan,self_regulation_band,1008,0,61,947,93.95,-2.61
+Algeria,ai_literacy_band,1006,25,941,40,3.98,-0.13
+Algeria,collaboration_band,1006,0,94,912,90.66,-0.91
+Algeria,critical_thinking_band,1006,0,158,848,84.29,1.1
+Algeria,digital_literacy_band,1006,0,107,899,89.36,-0.17
+Algeria,self_regulation_band,1006,0,35,971,96.52,-0.03
+Angola,ai_literacy_band,907,29,862,16,1.76,-2.35
+Angola,collaboration_band,907,0,66,841,92.72,1.16
+Angola,critical_thinking_band,907,0,207,700,77.18,-6.02
+Angola,digital_literacy_band,907,0,112,795,87.65,-1.88
+Angola,self_regulation_band,907,0,44,863,95.15,-1.41
+Argentina,ai_literacy_band,958,6,918,34,3.55,-0.56
+Argentina,collaboration_band,958,0,54,904,94.36,2.8
+Argentina,critical_thinking_band,958,0,154,804,83.92,0.73
+Argentina,digital_literacy_band,958,0,55,903,94.26,4.73
+Argentina,self_regulation_band,958,0,27,931,97.18,0.63
+Australia,ai_literacy_band,960,1,871,88,9.17,5.06
+Australia,collaboration_band,960,0,50,910,94.79,3.23
+Australia,critical_thinking_band,960,0,74,886,92.29,9.09
+Australia,digital_literacy_band,960,0,25,935,97.4,7.86
+Australia,self_regulation_band,960,0,10,950,98.96,2.4
+Austria,ai_literacy_band,1022,3,941,78,7.63,3.52
+Austria,collaboration_band,1022,0,71,951,93.05,1.49
+Austria,critical_thinking_band,1022,0,100,922,90.22,7.02
+Austria,digital_literacy_band,1022,0,30,992,97.06,7.53
+Austria,self_regulation_band,1022,0,8,1014,99.22,2.66
+Azerbaijan,ai_literacy_band,960,14,907,39,4.06,-0.05
+Azerbaijan,collaboration_band,960,0,93,867,90.31,-1.25
+Azerbaijan,critical_thinking_band,960,0,184,776,80.83,-2.37
+Azerbaijan,digital_literacy_band,960,0,64,896,93.33,3.8
+Azerbaijan,self_regulation_band,960,0,38,922,96.04,-0.51
+Bangladesh,ai_literacy_band,998,24,957,17,1.7,-2.41
+Bangladesh,collaboration_band,998,0,129,869,87.07,-4.49
+Bangladesh,critical_thinking_band,998,1,193,804,80.56,-2.64
+Bangladesh,digital_literacy_band,998,0,87,911,91.28,1.75
+Bangladesh,self_regulation_band,998,0,47,951,95.29,-1.26
+Belarus,ai_literacy_band,989,12,943,34,3.44,-0.67
+Belarus,collaboration_band,989,0,114,875,88.47,-3.09
+Belarus,critical_thinking_band,989,0,150,839,84.83,1.63
+Belarus,digital_literacy_band,989,0,77,912,92.21,2.68
+Belarus,self_regulation_band,989,0,30,959,96.97,0.41
+Belgium,ai_literacy_band,1023,8,946,69,6.74,2.63
+Belgium,collaboration_band,1023,0,66,957,93.55,1.99
+Belgium,critical_thinking_band,1023,0,100,923,90.22,7.03
+Belgium,digital_literacy_band,1023,0,45,978,95.6,6.07
+Belgium,self_regulation_band,1023,0,13,1010,98.73,2.18
+Benin,ai_literacy_band,1056,54,989,13,1.23,-2.88
+Benin,collaboration_band,1056,0,105,951,90.06,-1.51
+Benin,critical_thinking_band,1056,0,214,842,79.73,-3.46
+Benin,digital_literacy_band,1056,0,175,881,83.43,-6.1
+Benin,self_regulation_band,1056,0,52,1004,95.08,-1.48
+Bolivia,ai_literacy_band,1059,32,987,40,3.78,-0.33
+Bolivia,collaboration_band,1059,0,76,983,92.82,1.26
+Bolivia,critical_thinking_band,1059,0,180,879,83.0,-0.2
+Bolivia,digital_literacy_band,1059,0,133,926,87.44,-2.09
+Bolivia,self_regulation_band,1059,0,43,1016,95.94,-0.61
+Brazil,ai_literacy_band,1023,9,974,40,3.91,-0.2
+Brazil,collaboration_band,1023,0,57,966,94.43,2.87
+Brazil,critical_thinking_band,1023,0,161,862,84.26,1.06
+Brazil,digital_literacy_band,1023,0,58,965,94.33,4.8
+Brazil,self_regulation_band,1023,0,20,1003,98.04,1.49
+Bulgaria,ai_literacy_band,1003,9,957,37,3.69,-0.42
+Bulgaria,collaboration_band,1003,0,87,916,91.33,-0.24
+Bulgaria,critical_thinking_band,1003,0,148,855,85.24,2.05
+Bulgaria,digital_literacy_band,1003,0,45,958,95.51,5.98
+Bulgaria,self_regulation_band,1003,0,29,974,97.11,0.55
+Burkina Faso,ai_literacy_band,1049,74,963,12,1.14,-2.97
+Burkina Faso,collaboration_band,1049,0,121,928,88.47,-3.1
+Burkina Faso,critical_thinking_band,1049,0,214,835,79.6,-3.6
+Burkina Faso,digital_literacy_band,1049,0,251,798,76.07,-13.46
+Burkina Faso,self_regulation_band,1049,0,50,999,95.23,-1.32
+Burundi,ai_literacy_band,999,76,909,14,1.4,-2.71
+Burundi,collaboration_band,999,0,67,932,93.29,1.73
+Burundi,critical_thinking_band,999,0,243,756,75.68,-7.52
+Burundi,digital_literacy_band,999,0,244,755,75.58,-13.96
+Burundi,self_regulation_band,999,0,65,934,93.49,-3.06
+Cambodia,ai_literacy_band,997,30,936,31,3.11,-1.0
+Cambodia,collaboration_band,997,0,108,889,89.17,-2.4
+Cambodia,critical_thinking_band,997,0,268,729,73.12,-10.08
+Cambodia,digital_literacy_band,997,0,145,852,85.46,-4.07
+Cambodia,self_regulation_band,997,0,58,939,94.18,-2.37
+Cameroon,ai_literacy_band,990,27,936,27,2.73,-1.38
+Cameroon,collaboration_band,990,0,65,925,93.43,1.87
+Cameroon,critical_thinking_band,990,0,189,801,80.91,-2.29
+Cameroon,digital_literacy_band,990,0,125,865,87.37,-2.16
+Cameroon,self_regulation_band,990,0,42,948,95.76,-0.8
+Canada,ai_literacy_band,922,5,865,52,5.64,1.53
+Canada,collaboration_band,922,0,69,853,92.52,0.95
+Canada,critical_thinking_band,922,0,105,817,88.61,5.41
+Canada,digital_literacy_band,922,0,25,897,97.29,7.76
+Canada,self_regulation_band,922,0,18,904,98.05,1.49
+Chad,ai_literacy_band,1010,92,899,19,1.88,-2.23
+Chad,collaboration_band,1010,0,118,892,88.32,-3.25
+Chad,critical_thinking_band,1010,1,205,804,79.6,-3.6
+Chad,digital_literacy_band,1010,0,262,748,74.06,-15.47
+Chad,self_regulation_band,1010,0,55,955,94.55,-2.0
+Chile,ai_literacy_band,980,13,907,60,6.12,2.01
+Chile,collaboration_band,980,0,69,911,92.96,1.4
+Chile,critical_thinking_band,980,0,129,851,86.84,3.64
+Chile,digital_literacy_band,980,0,54,926,94.49,4.96
+Chile,self_regulation_band,980,0,31,949,96.84,0.28
+China,ai_literacy_band,1027,9,936,82,7.98,3.87
+China,collaboration_band,1027,0,116,911,88.7,-2.86
+China,critical_thinking_band,1027,0,134,893,86.95,3.75
+China,digital_literacy_band,1027,0,55,972,94.64,5.11
+China,self_regulation_band,1027,0,22,1005,97.86,1.3
+"China, Hong Kong Special Administrative Region",ai_literacy_band,967,1,860,106,10.96,6.85
+"China, Hong Kong Special Administrative Region",collaboration_band,967,0,53,914,94.52,2.96
+"China, Hong Kong Special Administrative Region",critical_thinking_band,967,0,125,842,87.07,3.87
+"China, Hong Kong Special Administrative Region",digital_literacy_band,967,0,20,947,97.93,8.4
+"China, Hong Kong Special Administrative Region",self_regulation_band,967,0,11,956,98.86,2.31
+Colombia,ai_literacy_band,1031,11,973,47,4.56,0.45
+Colombia,collaboration_band,1031,0,50,981,95.15,3.59
+Colombia,critical_thinking_band,1031,0,179,852,82.64,-0.56
+Colombia,digital_literacy_band,1031,0,77,954,92.53,3.0
+Colombia,self_regulation_band,1031,0,40,991,96.12,-0.43
+Cote d'Ivoire,ai_literacy_band,1011,32,942,37,3.66,-0.45
+Cote d'Ivoire,collaboration_band,1011,0,89,922,91.2,-0.37
+Cote d'Ivoire,critical_thinking_band,1011,0,159,852,84.27,1.07
+Cote d'Ivoire,digital_literacy_band,1011,0,87,924,91.39,1.86
+Cote d'Ivoire,self_regulation_band,1011,0,26,985,97.43,0.87
+Cuba,ai_literacy_band,986,49,919,18,1.83,-2.29
+Cuba,collaboration_band,986,0,96,890,90.26,-1.3
+Cuba,critical_thinking_band,986,0,226,760,77.08,-6.12
+Cuba,digital_literacy_band,986,0,202,784,79.51,-10.02
+Cuba,self_regulation_band,986,0,58,928,94.12,-2.44
+Czechia,ai_literacy_band,958,4,910,44,4.59,0.48
+Czechia,collaboration_band,958,0,98,860,89.77,-1.79
+Czechia,critical_thinking_band,958,0,93,865,90.29,7.09
+Czechia,digital_literacy_band,958,0,34,924,96.45,6.92
+Czechia,self_regulation_band,958,0,21,937,97.81,1.25
+Democratic People's Republic of Korea,ai_literacy_band,966,133,792,41,4.24,0.13
+Democratic People's Republic of Korea,collaboration_band,966,1,127,838,86.75,-4.81
+Democratic People's Republic of Korea,critical_thinking_band,966,0,150,816,84.47,1.27
+Democratic People's Republic of Korea,digital_literacy_band,966,0,323,643,66.56,-22.97
+Democratic People's Republic of Korea,self_regulation_band,966,0,20,946,97.93,1.38
+Democratic Republic of the Congo,ai_literacy_band,990,61,908,21,2.12,-1.99
+Democratic Republic of the Congo,collaboration_band,990,0,67,923,93.23,1.67
+Democratic Republic of the Congo,critical_thinking_band,990,0,174,816,82.42,-0.77
+Democratic Republic of the Congo,digital_literacy_band,990,0,180,810,81.82,-7.71
+Democratic Republic of the Congo,self_regulation_band,990,0,40,950,95.96,-0.59
+Dominican Republic,ai_literacy_band,1013,21,968,24,2.37,-1.74
+Dominican Republic,collaboration_band,1013,0,78,935,92.3,0.74
+Dominican Republic,critical_thinking_band,1013,0,204,809,79.86,-3.34
+Dominican Republic,digital_literacy_band,1013,0,114,899,88.75,-0.78
+Dominican Republic,self_regulation_band,1013,0,41,972,95.95,-0.6
+Ecuador,ai_literacy_band,986,19,936,31,3.14,-0.97
+Ecuador,collaboration_band,986,0,78,908,92.09,0.53
+Ecuador,critical_thinking_band,986,0,187,799,81.03,-2.16
+Ecuador,digital_literacy_band,986,0,89,897,90.97,1.44
+Ecuador,self_regulation_band,986,0,43,943,95.64,-0.92
+Egypt,ai_literacy_band,1012,19,946,47,4.64,0.53
+Egypt,collaboration_band,1012,0,86,926,91.5,-0.06
+Egypt,critical_thinking_band,1012,0,175,837,82.71,-0.49
+Egypt,digital_literacy_band,1012,0,96,916,90.51,0.98
+Egypt,self_regulation_band,1012,0,37,975,96.34,-0.21
+El Salvador,ai_literacy_band,971,22,910,39,4.02,-0.09
+El Salvador,collaboration_band,971,0,91,880,90.63,-0.93
+El Salvador,critical_thinking_band,971,0,192,779,80.23,-2.97
+El Salvador,digital_literacy_band,971,0,81,890,91.66,2.13
+El Salvador,self_regulation_band,971,0,36,935,96.29,-0.26
+Ethiopia,ai_literacy_band,995,55,918,22,2.21,-1.9
+Ethiopia,collaboration_band,995,0,86,909,91.36,-0.21
+Ethiopia,critical_thinking_band,995,0,190,805,80.9,-2.29
+Ethiopia,digital_literacy_band,995,0,194,801,80.5,-9.03
+Ethiopia,self_regulation_band,995,2,41,952,95.68,-0.88
+France,ai_literacy_band,1088,5,1015,68,6.25,2.14
+France,collaboration_band,1088,0,100,988,90.81,-0.75
+France,critical_thinking_band,1088,0,106,982,90.26,7.06
+France,digital_literacy_band,1088,0,36,1052,96.69,7.16
+France,self_regulation_band,1088,0,20,1068,98.16,1.61
+Germany,ai_literacy_band,967,14,894,59,6.1,1.99
+Germany,collaboration_band,967,0,81,886,91.62,0.06
+Germany,critical_thinking_band,967,0,86,881,91.11,7.91
+Germany,digital_literacy_band,967,0,41,926,95.76,6.23
+Germany,self_regulation_band,967,0,13,954,98.66,2.1
+Ghana,ai_literacy_band,1031,22,979,30,2.91,-1.2
+Ghana,collaboration_band,1031,0,66,965,93.6,2.04
+Ghana,critical_thinking_band,1031,0,211,820,79.53,-3.66
+Ghana,digital_literacy_band,1031,0,114,917,88.94,-0.59
+Ghana,self_regulation_band,1031,0,51,980,95.05,-1.5
+Greece,ai_literacy_band,985,10,930,45,4.57,0.46
+Greece,collaboration_band,985,0,110,875,88.83,-2.73
+Greece,critical_thinking_band,985,0,128,857,87.01,3.81
+Greece,digital_literacy_band,985,0,54,931,94.52,4.99
+Greece,self_regulation_band,985,0,25,960,97.46,0.91
+Guatemala,ai_literacy_band,1000,39,946,15,1.5,-2.61
+Guatemala,collaboration_band,1000,0,93,907,90.7,-0.86
+Guatemala,critical_thinking_band,1000,0,260,740,74.0,-9.2
+Guatemala,digital_literacy_band,1000,0,144,856,85.6,-3.93
+Guatemala,self_regulation_band,1000,0,50,950,95.0,-1.55
+Guinea,ai_literacy_band,991,75,899,17,1.72,-2.4
+Guinea,collaboration_band,991,0,95,896,90.41,-1.15
+Guinea,critical_thinking_band,991,1,212,778,78.51,-4.69
+Guinea,digital_literacy_band,991,0,204,787,79.41,-10.12
+Guinea,self_regulation_band,991,0,46,945,95.36,-1.2
+Haiti,ai_literacy_band,1042,100,928,14,1.34,-2.77
+Haiti,collaboration_band,1042,0,91,951,91.27,-0.3
+Haiti,critical_thinking_band,1042,0,265,777,74.57,-8.63
+Haiti,digital_literacy_band,1042,0,276,766,73.51,-16.02
+Haiti,self_regulation_band,1042,0,64,978,93.86,-2.7
+Honduras,ai_literacy_band,983,29,930,24,2.44,-1.67
+Honduras,collaboration_band,983,0,81,902,91.76,0.2
+Honduras,critical_thinking_band,983,0,206,777,79.04,-4.16
+Honduras,digital_literacy_band,983,0,113,870,88.5,-1.03
+Honduras,self_regulation_band,983,0,40,943,95.93,-0.62
+Hungary,ai_literacy_band,972,8,922,42,4.32,0.21
+Hungary,collaboration_band,972,0,110,862,88.68,-2.88
+Hungary,critical_thinking_band,972,0,135,837,86.11,2.91
+Hungary,digital_literacy_band,972,0,55,917,94.34,4.81
+Hungary,self_regulation_band,972,0,31,941,96.81,0.26
+India,ai_literacy_band,977,19,930,28,2.87,-1.25
+India,collaboration_band,977,0,74,903,92.43,0.86
+India,critical_thinking_band,977,0,159,818,83.73,0.53
+India,digital_literacy_band,977,0,91,886,90.69,1.15
+India,self_regulation_band,977,0,32,945,96.72,0.17
+Indonesia,ai_literacy_band,1017,14,968,35,3.44,-0.67
+Indonesia,collaboration_band,1017,0,87,930,91.45,-0.12
+Indonesia,critical_thinking_band,1017,0,172,845,83.09,-0.11
+Indonesia,digital_literacy_band,1017,0,62,955,93.9,4.37
+Indonesia,self_regulation_band,1017,0,31,986,96.95,0.4
+Iran (Islamic Republic of),ai_literacy_band,971,16,910,45,4.63,0.52
+Iran (Islamic Republic of),collaboration_band,971,0,94,877,90.32,-1.24
+Iran (Islamic Republic of),critical_thinking_band,971,0,129,842,86.71,3.52
+Iran (Islamic Republic of),digital_literacy_band,971,0,79,892,91.86,2.33
+Iran (Islamic Republic of),self_regulation_band,971,0,26,945,97.32,0.77
+Iraq,ai_literacy_band,1012,21,965,26,2.57,-1.54
+Iraq,collaboration_band,1012,0,80,932,92.09,0.53
+Iraq,critical_thinking_band,1012,0,182,830,82.02,-1.18
+Iraq,digital_literacy_band,1012,0,136,876,86.56,-2.97
+Iraq,self_regulation_band,1012,0,36,976,96.44,-0.11
+Italy,ai_literacy_band,1051,8,1008,35,3.33,-0.78
+Italy,collaboration_band,1051,0,111,940,89.44,-2.12
+Italy,critical_thinking_band,1051,0,114,937,89.15,5.95
+Italy,digital_literacy_band,1051,0,48,1003,95.43,5.9
+Italy,self_regulation_band,1051,0,22,1029,97.91,1.35
+Japan,ai_literacy_band,1010,5,911,94,9.31,5.2
+Japan,collaboration_band,1010,0,114,896,88.71,-2.85
+Japan,critical_thinking_band,1010,0,139,871,86.24,3.04
+Japan,digital_literacy_band,1010,0,54,956,94.65,5.12
+Japan,self_regulation_band,1010,0,16,994,98.42,1.86
+Kazakhstan,ai_literacy_band,993,11,940,42,4.23,0.12
+Kazakhstan,collaboration_band,993,0,88,905,91.14,-0.43
+Kazakhstan,critical_thinking_band,993,0,206,787,79.25,-3.94
+Kazakhstan,digital_literacy_band,993,0,93,900,90.63,1.1
+Kazakhstan,self_regulation_band,993,0,32,961,96.78,0.22
+Kenya,ai_literacy_band,973,37,912,24,2.47,-1.64
+Kenya,collaboration_band,973,0,55,918,94.35,2.78
+Kenya,critical_thinking_band,973,0,244,729,74.92,-8.28
+Kenya,digital_literacy_band,973,0,100,873,89.72,0.19
+Kenya,self_regulation_band,973,0,41,932,95.79,-0.77
+Madagascar,ai_literacy_band,982,58,909,15,1.53,-2.58
+Madagascar,collaboration_band,982,0,105,877,89.31,-2.26
+Madagascar,critical_thinking_band,982,0,214,768,78.21,-4.99
+Madagascar,digital_literacy_band,982,0,190,792,80.65,-8.88
+Madagascar,self_regulation_band,982,0,55,927,94.4,-2.15
+Malawi,ai_literacy_band,982,46,911,25,2.55,-1.57
+Malawi,collaboration_band,982,0,80,902,91.85,0.29
+Malawi,critical_thinking_band,982,0,266,716,72.91,-10.29
+Malawi,digital_literacy_band,982,0,175,807,82.18,-7.35
+Malawi,self_regulation_band,982,0,78,904,92.06,-4.5
+Malaysia,ai_literacy_band,999,2,929,68,6.81,2.7
+Malaysia,collaboration_band,999,0,71,928,92.89,1.33
+Malaysia,critical_thinking_band,999,0,134,865,86.59,3.39
+Malaysia,digital_literacy_band,999,0,39,960,96.1,6.57
+Malaysia,self_regulation_band,999,0,18,981,98.2,1.64
+Mali,ai_literacy_band,1009,78,916,15,1.49,-2.62
+Mali,collaboration_band,1009,0,98,911,90.29,-1.28
+Mali,critical_thinking_band,1009,0,219,790,78.3,-4.9
+Mali,digital_literacy_band,1009,0,245,764,75.72,-13.81
+Mali,self_regulation_band,1009,0,50,959,95.04,-1.51
+Mexico,ai_literacy_band,995,14,936,45,4.52,0.41
+Mexico,collaboration_band,995,0,70,925,92.96,1.4
+Mexico,critical_thinking_band,995,0,172,823,82.71,-0.49
+Mexico,digital_literacy_band,995,0,61,934,93.87,4.34
+Mexico,self_regulation_band,995,0,34,961,96.58,0.03
+Morocco,ai_literacy_band,993,15,952,26,2.62,-1.49
+Morocco,collaboration_band,993,0,83,910,91.64,0.08
+Morocco,critical_thinking_band,993,0,166,827,83.28,0.08
+Morocco,digital_literacy_band,993,0,97,896,90.23,0.7
+Morocco,self_regulation_band,993,0,27,966,97.28,0.73
+Mozambique,ai_literacy_band,998,41,936,21,2.1,-2.01
+Mozambique,collaboration_band,998,0,76,922,92.38,0.82
+Mozambique,critical_thinking_band,998,1,260,737,73.85,-9.35
+Mozambique,digital_literacy_band,998,0,146,852,85.37,-4.16
+Mozambique,self_regulation_band,998,0,71,927,92.89,-3.67
+Myanmar,ai_literacy_band,1017,28,972,17,1.67,-2.44
+Myanmar,collaboration_band,1017,0,122,895,88.0,-3.56
+Myanmar,critical_thinking_band,1017,0,197,820,80.63,-2.57
+Myanmar,digital_literacy_band,1017,0,163,854,83.97,-5.56
+Myanmar,self_regulation_band,1017,0,40,977,96.07,-0.49
+Nepal,ai_literacy_band,1009,38,952,19,1.88,-2.23
+Nepal,collaboration_band,1009,0,84,925,91.67,0.11
+Nepal,critical_thinking_band,1009,0,196,813,80.57,-2.62
+Nepal,digital_literacy_band,1009,0,141,868,86.03,-3.51
+Nepal,self_regulation_band,1009,0,53,956,94.75,-1.81
+Netherlands,ai_literacy_band,1043,3,955,85,8.15,4.04
+Netherlands,collaboration_band,1043,0,68,975,93.48,1.92
+Netherlands,critical_thinking_band,1043,0,97,946,90.7,7.5
+Netherlands,digital_literacy_band,1043,0,28,1015,97.32,7.78
+Netherlands,self_regulation_band,1043,0,18,1025,98.27,1.72
+Niger,ai_literacy_band,997,80,903,14,1.4,-2.71
+Niger,collaboration_band,997,0,104,893,89.57,-1.99
+Niger,critical_thinking_band,997,0,245,752,75.43,-7.77
+Niger,digital_literacy_band,997,0,279,718,72.02,-17.51
+Niger,self_regulation_band,997,0,58,939,94.18,-2.37
+Nigeria,ai_literacy_band,1031,19,973,39,3.78,-0.33
+Nigeria,collaboration_band,1031,0,84,947,91.85,0.29
+Nigeria,critical_thinking_band,1031,0,156,875,84.87,1.67
+Nigeria,digital_literacy_band,1031,0,74,957,92.82,3.29
+Nigeria,self_regulation_band,1031,0,35,996,96.61,0.05
+Pakistan,ai_literacy_band,996,19,937,40,4.02,-0.09
+Pakistan,collaboration_band,996,0,85,911,91.47,-0.1
+Pakistan,critical_thinking_band,996,0,176,820,82.33,-0.87
+Pakistan,digital_literacy_band,996,0,99,897,90.06,0.53
+Pakistan,self_regulation_band,996,0,31,965,96.89,0.33
+Paraguay,ai_literacy_band,1026,17,981,28,2.73,-1.38
+Paraguay,collaboration_band,1026,0,70,956,93.18,1.61
+Paraguay,critical_thinking_band,1026,0,182,844,82.26,-0.94
+Paraguay,digital_literacy_band,1026,0,102,924,90.06,0.53
+Paraguay,self_regulation_band,1026,1,34,991,96.59,0.03
+Peru,ai_literacy_band,979,12,924,43,4.39,0.28
+Peru,collaboration_band,979,0,64,915,93.46,1.9
+Peru,critical_thinking_band,979,0,140,839,85.7,2.5
+Peru,digital_literacy_band,979,0,75,904,92.34,2.81
+Peru,self_regulation_band,979,0,30,949,96.94,0.38
+Philippines,ai_literacy_band,1055,10,992,53,5.02,0.91
+Philippines,collaboration_band,1055,0,78,977,92.61,1.04
+Philippines,critical_thinking_band,1055,1,166,888,84.17,0.97
+Philippines,digital_literacy_band,1055,0,70,985,93.36,3.83
+Philippines,self_regulation_band,1055,0,44,1011,95.83,-0.72
+Poland,ai_literacy_band,1002,11,938,53,5.29,1.18
+Poland,collaboration_band,1002,0,83,919,91.72,0.15
+Poland,critical_thinking_band,1002,0,122,880,87.82,4.63
+Poland,digital_literacy_band,1002,0,51,951,94.91,5.38
+Poland,self_regulation_band,1002,0,18,984,98.2,1.65
+Portugal,ai_literacy_band,988,7,933,48,4.86,0.75
+Portugal,collaboration_band,988,0,73,915,92.61,1.05
+Portugal,critical_thinking_band,988,0,114,874,88.46,5.26
+Portugal,digital_literacy_band,988,0,44,944,95.55,6.02
+Portugal,self_regulation_band,988,0,20,968,97.98,1.42
+Republic of Korea,ai_literacy_band,1014,7,928,79,7.79,3.68
+Republic of Korea,collaboration_band,1014,0,78,936,92.31,0.74
+Republic of Korea,critical_thinking_band,1014,0,121,893,88.07,4.87
+Republic of Korea,digital_literacy_band,1014,0,44,970,95.66,6.13
+Republic of Korea,self_regulation_band,1014,0,13,1001,98.72,2.16
+Romania,ai_literacy_band,986,11,934,41,4.16,0.05
+Romania,collaboration_band,986,0,113,873,88.54,-3.02
+Romania,critical_thinking_band,986,0,134,852,86.41,3.21
+Romania,digital_literacy_band,986,0,51,935,94.83,5.3
+Romania,self_regulation_band,986,0,21,965,97.87,1.32
+Russian Federation,ai_literacy_band,1031,8,947,76,7.37,3.26
+Russian Federation,collaboration_band,1031,0,88,943,91.46,-0.1
+Russian Federation,critical_thinking_band,1031,0,136,895,86.81,3.61
+Russian Federation,digital_literacy_band,1031,0,41,990,96.02,6.49
+Russian Federation,self_regulation_band,1031,0,32,999,96.9,0.34
+Rwanda,ai_literacy_band,1010,36,936,38,3.76,-0.35
+Rwanda,collaboration_band,1010,0,47,963,95.35,3.78
+Rwanda,critical_thinking_band,1010,0,184,826,81.78,-1.42
+Rwanda,digital_literacy_band,1010,0,119,891,88.22,-1.31
+Rwanda,self_regulation_band,1010,0,45,965,95.54,-1.01
+Saudi Arabia,ai_literacy_band,1020,4,936,80,7.84,3.73
+Saudi Arabia,collaboration_band,1020,0,60,960,94.12,2.55
+Saudi Arabia,critical_thinking_band,1020,2,133,885,86.76,3.57
+Saudi Arabia,digital_literacy_band,1020,0,38,982,96.27,6.74
+Saudi Arabia,self_regulation_band,1020,0,17,1003,98.33,1.78
+Senegal,ai_literacy_band,1055,48,973,34,3.22,-0.89
+Senegal,collaboration_band,1055,0,73,982,93.08,1.52
+Senegal,critical_thinking_band,1055,1,215,839,79.53,-3.67
+Senegal,digital_literacy_band,1055,0,166,889,84.27,-5.27
+Senegal,self_regulation_band,1055,0,40,1015,96.21,-0.35
+Serbia,ai_literacy_band,953,19,895,39,4.09,-0.02
+Serbia,collaboration_band,953,0,94,859,90.14,-1.43
+Serbia,critical_thinking_band,953,0,152,801,84.05,0.85
+Serbia,digital_literacy_band,953,0,74,879,92.24,2.7
+Serbia,self_regulation_band,953,0,28,925,97.06,0.51
+Somalia,ai_literacy_band,975,36,902,37,3.79,-0.32
+Somalia,collaboration_band,975,0,87,888,91.08,-0.49
+Somalia,critical_thinking_band,975,0,170,805,82.56,-0.63
+Somalia,digital_literacy_band,975,0,148,827,84.82,-4.71
+Somalia,self_regulation_band,975,0,35,940,96.41,-0.14
+South Africa,ai_literacy_band,1062,6,1011,45,4.24,0.13
+South Africa,collaboration_band,1062,0,64,998,93.97,2.41
+South Africa,critical_thinking_band,1062,0,114,948,89.27,6.07
+South Africa,digital_literacy_band,1062,0,43,1019,95.95,6.42
+South Africa,self_regulation_band,1062,0,40,1022,96.23,-0.32
+Spain,ai_literacy_band,1013,6,948,59,5.82,1.71
+Spain,collaboration_band,1013,0,75,938,92.6,1.03
+Spain,critical_thinking_band,1013,0,133,880,86.87,3.67
+Spain,digital_literacy_band,1013,0,42,971,95.85,6.32
+Spain,self_regulation_band,1013,0,17,996,98.32,1.77
+Sri Lanka,ai_literacy_band,1021,29,968,24,2.35,-1.76
+Sri Lanka,collaboration_band,1021,0,91,930,91.09,-0.48
+Sri Lanka,critical_thinking_band,1021,0,175,846,82.86,-0.34
+Sri Lanka,digital_literacy_band,1021,0,115,906,88.74,-0.79
+Sri Lanka,self_regulation_band,1021,0,35,986,96.57,0.02
+Sudan,ai_literacy_band,934,36,873,25,2.68,-1.43
+Sudan,collaboration_band,934,0,100,834,89.29,-2.27
+Sudan,critical_thinking_band,934,0,133,801,85.76,2.56
+Sudan,digital_literacy_band,934,0,164,770,82.44,-7.09
+Sudan,self_regulation_band,934,0,25,909,97.32,0.77
+Sweden,ai_literacy_band,1022,3,938,81,7.93,3.81
+Sweden,collaboration_band,1022,0,58,964,94.32,2.76
+Sweden,critical_thinking_band,1022,0,118,904,88.45,5.26
+Sweden,digital_literacy_band,1022,0,26,996,97.46,7.92
+Sweden,self_regulation_band,1022,0,7,1015,99.32,2.76
+Switzerland,ai_literacy_band,975,4,885,86,8.82,4.71
+Switzerland,collaboration_band,975,0,57,918,94.15,2.59
+Switzerland,critical_thinking_band,975,0,80,895,91.79,8.6
+Switzerland,digital_literacy_band,975,0,29,946,97.03,7.49
+Switzerland,self_regulation_band,975,1,9,965,98.97,2.42
+Syrian Arab Republic,ai_literacy_band,976,20,928,28,2.87,-1.24
+Syrian Arab Republic,collaboration_band,976,0,95,881,90.27,-1.3
+Syrian Arab Republic,critical_thinking_band,976,0,106,870,89.14,5.94
+Syrian Arab Republic,digital_literacy_band,976,0,117,859,88.01,-1.52
+Syrian Arab Republic,self_regulation_band,976,0,22,954,97.75,1.19
+Taiwan,ai_literacy_band,1002,4,901,97,9.68,5.57
+Taiwan,collaboration_band,1002,0,79,923,92.12,0.55
+Taiwan,critical_thinking_band,1002,0,144,858,85.63,2.43
+Taiwan,digital_literacy_band,1002,0,43,959,95.71,6.18
+Taiwan,self_regulation_band,1002,0,18,984,98.2,1.65
+Tajikistan,ai_literacy_band,981,29,928,24,2.45,-1.66
+Tajikistan,collaboration_band,981,0,102,879,89.6,-1.96
+Tajikistan,critical_thinking_band,981,1,216,764,77.88,-5.32
+Tajikistan,digital_literacy_band,981,0,149,832,84.81,-4.72
+Tajikistan,self_regulation_band,981,0,41,940,95.82,-0.73
+Thailand,ai_literacy_band,1001,12,925,64,6.39,2.28
+Thailand,collaboration_band,1001,0,91,910,90.91,-0.65
+Thailand,critical_thinking_band,1001,0,185,816,81.52,-1.68
+Thailand,digital_literacy_band,1001,0,82,919,91.81,2.28
+Thailand,self_regulation_band,1001,0,39,962,96.1,-0.45
+Tunisia,ai_literacy_band,982,20,920,42,4.28,0.17
+Tunisia,collaboration_band,982,0,80,902,91.85,0.29
+Tunisia,critical_thinking_band,982,0,175,807,82.18,-1.02
+Tunisia,digital_literacy_band,982,0,99,883,89.92,0.39
+Tunisia,self_regulation_band,982,0,33,949,96.64,0.09
+Türkiye,ai_literacy_band,1079,4,1010,65,6.02,1.91
+Türkiye,collaboration_band,1079,0,101,978,90.64,-0.92
+Türkiye,critical_thinking_band,1079,0,135,944,87.49,4.29
+Türkiye,digital_literacy_band,1079,0,49,1030,95.46,5.93
+Türkiye,self_regulation_band,1079,0,26,1053,97.59,1.04
+Uganda,ai_literacy_band,1022,34,972,16,1.57,-2.55
+Uganda,collaboration_band,1022,0,50,972,95.11,3.54
+Uganda,critical_thinking_band,1022,0,230,792,77.5,-5.7
+Uganda,digital_literacy_band,1022,0,147,875,85.62,-3.91
+Uganda,self_regulation_band,1022,0,78,944,92.37,-4.19
+Ukraine,ai_literacy_band,983,9,926,48,4.88,0.77
+Ukraine,collaboration_band,983,0,102,881,89.62,-1.94
+Ukraine,critical_thinking_band,983,0,171,812,82.6,-0.59
+Ukraine,digital_literacy_band,983,0,57,926,94.2,4.67
+Ukraine,self_regulation_band,983,0,30,953,96.95,0.39
+United Kingdom of Great Britain and Northern Ireland,ai_literacy_band,976,1,921,54,5.53,1.42
+United Kingdom of Great Britain and Northern Ireland,collaboration_band,976,0,74,902,92.42,0.86
+United Kingdom of Great Britain and Northern Ireland,critical_thinking_band,976,0,69,907,92.93,9.73
+United Kingdom of Great Britain and Northern Ireland,digital_literacy_band,976,0,16,960,98.36,8.83
+United Kingdom of Great Britain and Northern Ireland,self_regulation_band,976,0,13,963,98.67,2.11
+United Republic of Tanzania,ai_literacy_band,962,36,907,19,1.98,-2.14
+United Republic of Tanzania,collaboration_band,962,0,84,878,91.27,-0.29
+United Republic of Tanzania,critical_thinking_band,962,0,224,738,76.72,-6.48
+United Republic of Tanzania,digital_literacy_band,962,0,145,817,84.93,-4.6
+United Republic of Tanzania,self_regulation_band,962,0,36,926,96.26,-0.3
+United States of America,ai_literacy_band,992,2,919,71,7.16,3.05
+United States of America,collaboration_band,992,0,54,938,94.56,2.99
+United States of America,critical_thinking_band,992,0,64,928,93.55,10.35
+United States of America,digital_literacy_band,992,0,26,966,97.38,7.85
+United States of America,self_regulation_band,992,0,8,984,99.19,2.64
+Uzbekistan,ai_literacy_band,972,22,927,23,2.37,-1.74
+Uzbekistan,collaboration_band,972,0,104,868,89.3,-2.26
+Uzbekistan,critical_thinking_band,972,0,189,783,80.56,-2.64
+Uzbekistan,digital_literacy_band,972,0,107,865,88.99,-0.54
+Uzbekistan,self_regulation_band,972,0,41,931,95.78,-0.77
+Venezuela (Bolivarian Republic of),ai_literacy_band,1018,9,972,37,3.63,-0.48
+Venezuela (Bolivarian Republic of),collaboration_band,1018,0,69,949,93.22,1.66
+Venezuela (Bolivarian Republic of),critical_thinking_band,1018,0,173,845,83.01,-0.19
+Venezuela (Bolivarian Republic of),digital_literacy_band,1018,0,68,950,93.32,3.79
+Venezuela (Bolivarian Republic of),self_regulation_band,1018,0,22,996,97.84,1.28
+Viet Nam,ai_literacy_band,1038,10,984,44,4.24,0.13
+Viet Nam,collaboration_band,1038,0,85,953,91.81,0.25
+Viet Nam,critical_thinking_band,1038,0,184,854,82.27,-0.93
+Viet Nam,digital_literacy_band,1038,0,86,952,91.71,2.18
+Viet Nam,self_regulation_band,1038,0,27,1011,97.4,0.84
+Yemen,ai_literacy_band,956,61,869,26,2.72,-1.39
+Yemen,collaboration_band,956,0,123,833,87.13,-4.43
+Yemen,critical_thinking_band,956,0,191,765,80.02,-3.18
+Yemen,digital_literacy_band,956,0,214,742,77.62,-11.92
+Yemen,self_regulation_band,956,0,49,907,94.87,-1.68
+Zambia,ai_literacy_band,995,18,932,45,4.52,0.41
+Zambia,collaboration_band,995,0,52,943,94.77,3.21
+Zambia,critical_thinking_band,995,0,188,807,81.11,-2.09
+Zambia,digital_literacy_band,995,0,92,903,90.75,1.22
+Zambia,self_regulation_band,995,0,43,952,95.68,-0.88
+Zimbabwe,ai_literacy_band,998,29,947,22,2.2,-1.91
+Zimbabwe,collaboration_band,998,0,61,937,93.89,2.32
+Zimbabwe,critical_thinking_band,998,0,174,824,82.57,-0.63
+Zimbabwe,digital_literacy_band,998,0,117,881,88.28,-1.25
+Zimbabwe,self_regulation_band,998,0,50,948,94.99,-1.56

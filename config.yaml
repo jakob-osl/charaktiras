@@ -1,0 +1,62 @@
+# Configuration for Charaktiras persona generation pipeline
+
+# Paths
+paths:
+  data_dir: "data"
+  output_dir: "output"
+  system_prompt: "system_prompt.txt"
+  countries_file: "data/top_100_countries.txt"
+  isced_distribution_csv: "data/tert_ed_by_isced/graduates_by_country_and_field_readable.csv"
+  snippets_by_isced_csv: "data/tert_ed_by_isced/snippet_isced-code_score.csv"
+  grade_pmf_csv: "data/grade_pmf.csv"
+
+# API settings
+api:
+  model: "gpt-5-nano"
+  temperature: null # set to a number like 0.7 to pass temperature to the API
+  dry_run: false
+  max_workers: 20 # concurrent LLM requests; tune down if rate limits or local backends struggle
+  max_consecutive_errors: 5 # stop a run after this many consecutive backend/job exceptions
+
+# Generation backend settings. The split is configured under generation.backend_split.
+backends:
+  remote:
+    type: "openai"
+    model: "gpt-5-nano"
+    temperature: null
+    api_key_env: "OPENAI_API_KEY"
+  local:
+    type: "ollama"
+    model: "llama3.1"
+    temperature: null
+    base_url: "http://localhost:11434"
+    timeout_seconds: 300
+
+metadata:
+  pipeline_version: "manifest-v1"
+  prompt_version: "prompt-v1"
+
+# Generation settings
+generation:
+  num_samples: 100000 # or null for per-country mode
+  per_country: null # number of personas per country, or null for random mode
+  random_seed: null # set to an integer for reproducible job preparation; null generates and records a run seed
+  min_grades: 5
+  max_grades: 10
+  grade_rho: 0.6 # correlation for grades
+  backend_split:
+    remote:
+      ratio: 1.0
+    local:
+      ratio: 0.0
+  verbs: [
+      "read",
+      "study",
+      "analyze",
+      "review",
+      "write",
+    ] # possible verbs for persona generation
+
+# Output settings
+output:
+  folder: "0810" # subfolder in output_dir

@@ -1,0 +1,14 @@
+python-dotenv
+openai
+datasets
+pyyaml
+numpy
+scipy
+sentence-transformers
+hdbscan
+umap-learn
+matplotlib
+seaborn
+pandas
+scikit-learn
+duckdb

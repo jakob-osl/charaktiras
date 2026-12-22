@@ -1,0 +1,4 @@
+grade_group,persona_count,answer_count,accuracy,expected_persona_count,expected_answer_count
+strong,30,900,0.74,30,900
+middle,30,900,0.6744444444444444,30,900
+weak,30,900,0.5833333333333334,30,900

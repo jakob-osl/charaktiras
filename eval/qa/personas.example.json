@@ -1,0 +1,41 @@
+[
+  {
+    "id": "example-only-replace-with-original-persona-id",
+    "exclude": false,
+    "subject": "computer_science",
+    "persona": {
+      "country": "Austria",
+      "age_band": "20-22",
+      "gender": "female",
+      "native_language": "German",
+      "work_hours_band": "1-10",
+      "isced_level": 6,
+      "study_mode": "full-time",
+      "semester_or_year": "year 2",
+      "isced_f_2digit": "06",
+      "institution_type": "university",
+      "international_student": false,
+      "gpa_band": "mid",
+      "critical_thinking_band": "high",
+      "collaboration_band": "mid",
+      "self_regulation_band": "high",
+      "digital_literacy_band": "high",
+      "ai_literacy_band": "mid",
+      "Completed Courses with Grades": [
+        {"course": "Programming", "grade": 1},
+        {"course": "Algorithms", "grade": 2},
+        {"course": "Databases", "grade": 1},
+        {"course": "Computer Networks", "grade": 2},
+        {"course": "Discrete Mathematics", "grade": 2}
+      ],
+      "Education History": "Second-year computer science undergraduate.",
+      "Skills and Interests": "Programming, databases, and algorithms.",
+      "Weaknesses and Challenges": "Still developing confidence in mathematical proofs.",
+      "Work Experience": "Part-time university IT support.",
+      "Hobbies": "Hiking and puzzle games.",
+      "Learning Style and Preferences": "Worked examples followed by independent practice.",
+      "Family and Background": "Supportive family with an interest in education.",
+      "persona_stub": "Computer science undergraduate interested in practical software development."
+    }
+  }
+]

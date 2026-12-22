@@ -1,0 +1,463 @@
+id,name
+ABW,Aruba
+AFG,Afghanistan
+AGO,Angola
+AIA,Anguilla
+ALA,Åland Islands
+ALB,Albania
+AND,Andorra
+ANT,Netherlands Antilles
+ARE,United Arab Emirates
+ARG,Argentina
+ARM,Armenia
+ASM,American Samoa
+ATG,Antigua and Barbuda
+AUS,Australia
+AUT,Austria
+AZE,Azerbaijan
+BDI,Burundi
+BEL,Belgium
+BEN,Benin
+BFA,Burkina Faso
+BGD,Bangladesh
+BGR,Bulgaria
+BHR,Bahrain
+BHS,Bahamas
+BIH,Bosnia and Herzegovina
+BLM,Saint-Barthélemy
+BLR,Belarus
+BLZ,Belize
+BMU,Bermuda
+BOL,Bolivia (Plurinational State of)
+BRA,Brazil
+BRB,Barbados
+BRN,Brunei Darussalam
+BTN,Bhutan
+BWA,Botswana
+CAF,Central African Republic
+CAN,Canada
+CHE,Switzerland
+CHL,Chile
+CHN,China
+CIV,Côte d'Ivoire
+CMR,Cameroon
+COD,Democratic Republic of the Congo
+COG,Congo
+COK,Cook Islands
+COL,Colombia
+COM,Comoros
+CPV,Cabo Verde
+CRI,Costa Rica
+CUB,Cuba
+CUW,Curaçao
+CYM,Cayman Islands
+CYP,Cyprus
+CZE,Czechia
+DEU,Germany
+DJI,Djibouti
+DMA,Dominica
+DNK,Denmark
+DOM,Dominican Republic
+DZA,Algeria
+ECU,Ecuador
+EGY,Egypt
+ERI,Eritrea
+ESH,Western Sahara
+ESP,Spain
+EST,Estonia
+ETH,Ethiopia
+FIN,Finland
+FJI,Fiji
+FLK,Falkland Islands (Malvinas)
+FRA,France
+FRO,Faeroe Islands
+FSM,Micronesia (Federated States of)
+GAB,Gabon
+GBR,United Kingdom of Great Britain and Northern Ireland
+GEO,Georgia
+GGY,Guernsey
+GHA,Ghana
+GIB,Gibraltar
+GIN,Guinea
+GLP,Guadeloupe
+GMB,Gambia
+GNB,Guinea-Bissau
+GNQ,Equatorial Guinea
+GRC,Greece
+GRD,Grenada
+GRL,Greenland
+GTM,Guatemala
+GUF,French Guiana
+GUM,Guam
+GUY,Guyana
+HKG,"China, Hong Kong Special Administrative Region"
+HND,Honduras
+HRV,Croatia
+HTI,Haiti
+HUN,Hungary
+IDN,Indonesia
+IMN,Isle of Man
+IND,India
+IRL,Ireland
+IRN,Iran (Islamic Republic of)
+IRQ,Iraq
+ISL,Iceland
+ISR,Israel
+ITA,Italy
+JAM,Jamaica
+JEY,Jersey
+JOR,Jordan
+JPN,Japan
+KAZ,Kazakhstan
+KEN,Kenya
+KGZ,Kyrgyzstan
+KHM,Cambodia
+KIR,Kiribati
+KNA,Saint Kitts and Nevis
+KOR,Republic of Korea
+KWT,Kuwait
+LAO,Lao People's Democratic Republic
+LBN,Lebanon
+LBR,Liberia
+LBY,Libya
+LCA,Saint Lucia
+LIE,Liechtenstein
+LKA,Sri Lanka
+LSO,Lesotho
+LTU,Lithuania
+LUX,Luxembourg
+LVA,Latvia
+MAC,"China, Macao Special Administrative Region"
+MAF,Saint-Martin (French part)
+MAR,Morocco
+MCO,Monaco
+MDA,Republic of Moldova
+MDG,Madagascar
+MDV,Maldives
+MEX,Mexico
+MHL,Marshall Islands
+MKD,North Macedonia
+MLI,Mali
+MLT,Malta
+MMR,Myanmar
+MNE,Montenegro
+MNG,Mongolia
+MNP,Northern Mariana Islands
+MOZ,Mozambique
+MRT,Mauritania
+MSR,Montserrat
+MTQ,Martinique
+MUS,Mauritius
+MWI,Malawi
+MYS,Malaysia
+MYT,Mayotte
+NAM,Namibia
+NCL,New Caledonia
+NER,Niger
+NFK,Norfolk Island
+NGA,Nigeria
+NIC,Nicaragua
+NIU,Niue
+NLD,Netherlands
+NOR,Norway
+NPL,Nepal
+NRU,Nauru
+NZL,New Zealand
+OMN,Oman
+PAK,Pakistan
+PAN,Panama
+PCN,Pitcairn
+PER,Peru
+PHL,Philippines
+PLW,Palau
+PNG,Papua New Guinea
+POL,Poland
+PRI,Puerto Rico
+PRK,Democratic People's Republic of Korea
+PRT,Portugal
+PRY,Paraguay
+PSE,Palestine
+PYF,French Polynesia
+QAT,Qatar
+REU,Réunion
+ROU,Romania
+RUS,Russian Federation
+RWA,Rwanda
+SAU,Saudi Arabia
+SDN,Sudan
+SEN,Senegal
+SGP,Singapore
+SHN,Saint Helena
+SJM,Svalbard and Jan Mayen Islands
+SLB,Solomon Islands
+SLE,Sierra Leone
+SLV,El Salvador
+SMR,San Marino
+SOM,Somalia
+SPM,Saint Pierre and Miquelon
+SRB,Serbia
+SSD,South Sudan
+STP,Sao Tome and Principe
+SUR,Suriname
+SVK,Slovakia
+SVN,Slovenia
+SWE,Sweden
+SWZ,Eswatini
+SXM,Sint Maarten (Dutch part)
+SYC,Seychelles
+SYR,Syrian Arab Republic
+TCA,Turks and Caicos Islands
+TCD,Chad
+TGO,Togo
+THA,Thailand
+TJK,Tajikistan
+TKL,Tokelau
+TKM,Turkmenistan
+TLS,Timor-Leste
+TON,Tonga
+TTO,Trinidad and Tobago
+TUN,Tunisia
+TUR,Türkiye
+TUV,Tuvalu
+TZA,United Republic of Tanzania
+UGA,Uganda
+UKR,Ukraine
+URY,Uruguay
+USA,United States of America
+UZB,Uzbekistan
+VAT,Holy See
+VCT,Saint Vincent and the Grenadines
+VEN,Venezuela (Bolivarian Republic of)
+VGB,British Virgin Islands
+VIR,United States Virgin Islands
+VNM,Viet Nam
+VUT,Vanuatu
+WLF,Wallis and Futuna Islands
+WSM,Samoa
+XDN,Sudan (pre-secession)
+YEM,Yemen
+ZAF,South Africa
+ZMB,Zambia
+ZWE,Zimbabwe
+ZZA,Channel Islands
+AIMS: Asia and the Pacific,Asia and the Pacific
+AIMS: Central Asia,Central Asia
+AIMS: East Asia,East Asia
+AIMS: East Asia and the Pacific,East Asia and the Pacific
+AIMS: Pacific,Pacific
+AIMS: South and West Asia,South and West Asia
+ALECSO: Gulf countries,Gulf countries
+ALECSO: Least developed countries,Least developed countries
+ALECSO: Maghreb countries,Maghreb countries
+ALECSO: Mashriq countries,Mashriq countries
+ALECSO: Member countries,Member countries
+CECC-SICA,All countries
+ECA: AMU (UNSDCode:98111),AMU (UNSDCode:98111)
+ECA: African Union Commission (UNSDCode:98106),African Union Commission (UNSDCode:98106)
+ECA: All countries (UNSDCode:98100),All countries (UNSDCode:98100)
+ECA: CEN-SAD (UNSDCode:98112),CEN-SAD (UNSDCode:98112)
+ECA: COMESA (UNSDCode:98113),COMESA (UNSDCode:98113)
+ECA: Central Africa (UNSDCode:98101),Central Africa (UNSDCode:98101)
+ECA: EAC (UNSDCode:98114),EAC (UNSDCode:98114)
+ECA: ECA: Oil LDCs (UNSDCode:98122),ECA: Oil LDCs (UNSDCode:98122)
+ECA: ECCAS (UNSDCode:98107),ECCAS (UNSDCode:98107)
+ECA: ECOWAS (UNSDCode:98108),ECOWAS (UNSDCode:98108)
+ECA: East Africa (UNSDCode:98102),East Africa (UNSDCode:98102)
+ECA: IGAD (UNSDCode:98109),IGAD (UNSDCode:98109)
+ECA: Island economies (UNSDCode:98115),Island economies (UNSDCode:98115)
+ECA: Land-locked LDCs (UNSDCode:98117),Land-locked LDCs (UNSDCode:98117)
+ECA: Land-locked countries (UNSDCode:98116),Land-locked countries (UNSDCode:98116)
+ECA: Least developed countries (UNSDCode:98118),Least developed countries (UNSDCode:98118)
+ECA: Mineral-rich countries (UNSDCode:98119),Mineral-rich countries (UNSDCode:98119)
+ECA: Non-Oil LDCs (UNSDCode:98120),Non-Oil LDCs (UNSDCode:98120)
+ECA: Non-Oil Producing (UNSDCode:98121),Non-Oil Producing (UNSDCode:98121)
+ECA: North Africa (UNSDCode:98103),North Africa (UNSDCode:98103)
+ECA: Oil producing economies (UNSDCode:98123),Oil producing economies (UNSDCode:98123)
+ECA: SADC (UNSDCode:98110),SADC (UNSDCode:98110)
+ECA: Sahel (UNSDCode:98124),Sahel (UNSDCode:98124)
+ECA: Small Island states (UNSDCode:98125),Small Island states (UNSDCode:98125)
+ECA: Southern Africa (UNSDCode:98104),Southern Africa (UNSDCode:98104)
+ECA: Sub-Saharan Africa (UNSDCode:98126),Sub-Saharan Africa (UNSDCode:98126)
+ECA: West Africa (UNSDCode:98105),West Africa (UNSDCode:98105)
+ECE: All countries (UNSDCode:98200),All countries (UNSDCode:98200)
+ECE: CIS (CWG) (UNSDCode:98201),CIS (CWG) (UNSDCode:98201)
+"ECE: Eastern Europe, Caucasus and Central Asia (CIS) (UNSDCode:98202)","Eastern Europe, Caucasus and Central Asia (CIS) (UNSDCode:98202)"
+ECE: Eurasian Economic Union (EAEU) (UNSDCode:98206),Eurasian Economic Union (EAEU) (UNSDCode:98206)
+ECE: Euro area (E25) (UNSDCode:98204),Euro area (E25) (UNSDCode:98204)
+ECE: European Union (EMU) (UNSDCode:98203),European Union (EMU) (UNSDCode:98203)
+ECE: West Balkans (ST7) (UNSDCode:98205),West Balkans (ST7) (UNSDCode:98205)
+ECLAC: All countries (UNSDCode:98300),All countries (UNSDCode:98300)
+ECLAC: Carribean (UNSDCode:98301),Carribean (UNSDCode:98301)
+ECLAC: Latin America (UNSDCode:98302),Latin America (UNSDCode:98302)
+ESCAP: ASEAN (ASEAN) (UNSDCode:98406),ASEAN (ASEAN) (UNSDCode:98406)
+ESCAP: Africa (AFR) (UNSDCode:98405),Africa (AFR) (UNSDCode:98405)
+ESCAP: All countries (UNSDCode:98400),All countries (UNSDCode:98400)
+ESCAP: Countries with Special Needs (CSN) (UNSDCode:98434),Countries with Special Needs (CSN) (UNSDCode:98434)
+ESCAP: ECO (ECO) (UNSDCode:98407),ECO (ECO) (UNSDCode:98407)
+ESCAP: East and North-East Asia (ENEA) (UNSDCode:98408),East and North-East Asia (ENEA) (UNSDCode:98408)
+ESCAP: Europe (Europe) (UNSDCode:98423),Europe (Europe) (UNSDCode:98423)
+ESCAP: LDC (LDC_E) (UNSDCode:98411),LDC (LDC_E) (UNSDCode:98411)
+ESCAP: LLDC (LLDC_E) (UNSDCode:98412),LLDC (LLDC_E) (UNSDCode:98412)
+ESCAP: Latin America (LAC) (UNSDCode:98424),Latin America (LAC) (UNSDCode:98424)
+ESCAP: North America (NAM) (UNSDCode:98425),North America (NAM) (UNSDCode:98425)
+ESCAP: North and Central Asia (NCA) (UNSDCode:98417),North and Central Asia (NCA) (UNSDCode:98417)
+ESCAP: Other Area (OTH_REGION) (UNSDCode:98426),Other Area (OTH_REGION) (UNSDCode:98426)
+ESCAP: PACIFIC (PAC) (UNSDCode:98418),PACIFIC (PAC) (UNSDCode:98418)
+ESCAP: Pacific island developing economies (PIDE) (UNSDCode:98427),Pacific island developing economies (PIDE) (UNSDCode:98427)
+ESCAP: SAARC (SAARC) (UNSDCode:98428),SAARC (SAARC) (UNSDCode:98428)
+ESCAP: Small Islands Developing States (SIDS) (UNSDCode:98435),Small Islands Developing States (SIDS) (UNSDCode:98435)
+ESCAP: South and South-West Asia (SSWA) (UNSDCode:98420),South and South-West Asia (SSWA) (UNSDCode:98420)
+ESCAP: South-East Asia (SEA) (UNSDCode:98419),South-East Asia (SEA) (UNSDCode:98419)
+ESCAP: WB High Income Economies (WB_HIGH) (UNSDCode:98436),WB High Income Economies (WB_HIGH) (UNSDCode:98436)
+ESCAP: WB Low Income Economies (WB_LOW) (UNSDCode:98439),WB Low Income Economies (WB_LOW) (UNSDCode:98439)
+ESCAP: WB Lower Middle Income Economies (WB_LOWER_MID) (UNSDCode:98438),WB Lower Middle Income Economies (WB_LOWER_MID) (UNSDCode:98438)
+ESCAP: WB Upper Middle Income Economies (WB_UPPER_MID) (UNSDCode:98437),WB Upper Middle Income Economies (WB_UPPER_MID) (UNSDCode:98437)
+ESCWA: All countries (UNSDCode:98500),All countries (UNSDCode:98500)
+ESCWA: Arab LDCs subregion (UNSDCode:98505),Arab LDCs subregion (UNSDCode:98505)
+ESCWA: Arab Low-Income Countries (LICs) (UNSDCode:98509),Arab Low-Income Countries (LICs) (UNSDCode:98509)
+ESCWA: Arab Middle-Income Countries (MICs) (UNSDCode:98508),Arab Middle-Income Countries (MICs) (UNSDCode:98508)
+ESCWA: Arab countries (UNSDCode:98501),Arab countries (UNSDCode:98501)
+ESCWA: Arab countries in-conflict (UNSDCode:98506),Arab countries in-conflict (UNSDCode:98506)
+ESCWA: Arab non-conflict and non-LDC middle income countries (UNSDCode:98507),Arab non-conflict and non-LDC middle income countries (UNSDCode:98507)
+ESCWA: Gulf Cooperation Council (GCC) (UNSDCode:98502),Gulf Cooperation Council (GCC) (UNSDCode:98502)
+ESCWA: Maghreb subregion (UNSDCode:98504),Maghreb subregion (UNSDCode:98504)
+ESCWA: Mashreq subregion (UNSDCode:98503),Mashreq subregion (UNSDCode:98503)
+"GPE: East Asia & Pacific WB FY24, December 2024","East Asia & Pacific WB FY24, December 2024"
+"GPE: Europe & Central Asia WB FY24, December 2024","Europe & Central Asia WB FY24, December 2024"
+"GPE: Fragile or Conflict-affected countries (FCAC) FY24, December 2024","Fragile or Conflict-affected countries (FCAC) FY24, December 2024"
+"GPE: High income WB FY24, December 2024","High income WB FY24, December 2024"
+"GPE: Latin America & Caribbean WB FY24, December 2024","Latin America & Caribbean WB FY24, December 2024"
+"GPE: Low income WB FY24, December 2024","Low income WB FY24, December 2024"
+"GPE: Lower middle Income WB FY24, December 2024","Lower middle Income WB FY24, December 2024"
+"GPE: Middle East & North Africa WB FY24, December 2024","Middle East & North Africa WB FY24, December 2024"
+"GPE: Non Fragile & non Conflict-affected countries (NON-FCAC) FY24, December 2024","Non Fragile & non Conflict-affected countries (NON-FCAC) FY24, December 2024"
+"GPE: Overall FY24, all 90 countries, December 2024","Overall FY24, all 90 countries, December 2024"
+GPE: Region 1,Region 1
+GPE: Region 2,Region 2
+GPE: Region 3,Region 3
+"GPE: Small island and landlocked developing states, December 2024","Small island and landlocked developing states, December 2024"
+"GPE: South Asia WB FY24, December 2024","South Asia WB FY24, December 2024"
+"GPE: Sub-Saharan Africa WB FY24, December 2024","Sub-Saharan Africa WB FY24, December 2024"
+"GPE: Upper middle Income WB FY24, December 2024","Upper middle Income WB FY24, December 2024"
+MDG: Caribbean,Caribbean
+MDG: Caucasus and Central Asia,Caucasus and Central Asia
+MDG: Developed regions,Developed regions
+MDG: Developing regions,Developing regions
+MDG: Eastern Asia,Eastern Asia
+MDG: Eastern Asia (excluding China),Eastern Asia (excluding China)
+MDG: Latin America,Latin America
+MDG: Latin America and the Caribbean,Latin America and the Caribbean
+MDG: Northern Africa,Northern Africa
+MDG: Oceania,Oceania
+MDG: South-eastern Asia,South-eastern Asia
+MDG: Southern Asia,Southern Asia
+MDG: Southern Asia (excluding India),Southern Asia (excluding India)
+MDG: Sub-Saharan Africa,Sub-Saharan Africa
+MDG: Western Asia,Western Asia
+MDG: World,World
+SDG: Australia and New Zealand,Australia and New Zealand
+SDG: Central Asia,Central Asia
+SDG: Central and Southern Asia,Central and Southern Asia
+SDG: Eastern Asia,Eastern Asia
+SDG: Eastern and South-Eastern Asia,Eastern and South-Eastern Asia
+SDG: Europe,Europe
+SDG: Europe and Northern America,Europe and Northern America
+"SDG: Europe, Northern America, Australia and New Zealand","Europe, Northern America, Australia and New Zealand"
+SDG: Landlocked Developing Countries,Landlocked Developing Countries
+SDG: Latin America and the Caribbean,Latin America and the Caribbean
+SDG: Least Developed Countries,Least Developed Countries
+SDG: Northern Africa,Northern Africa
+SDG: Northern Africa and Western Asia,Northern Africa and Western Asia
+SDG: Northern America,Northern America
+SDG: Oceania,Oceania
+SDG: Oceania (excluding Australia and New Zealand),Oceania (excluding Australia and New Zealand)
+SDG: Small Island Developing States,Small Island Developing States
+SDG: South-Eastern Asia,South-Eastern Asia
+SDG: Southern Asia,Southern Asia
+SDG: Sub-Saharan Africa,Sub-Saharan Africa
+SDG: Western Asia,Western Asia
+SDG: World,World
+UIS: Arab States,Arab States
+UIS: Central Asia,Central Asia
+UIS: Central and Eastern Europe,Central and Eastern Europe
+UIS: East Asia and the Pacific,East Asia and the Pacific
+UIS: Latin America and the Caribbean,Latin America and the Caribbean
+UIS: North America and Western Europe,North America and Western Europe
+UIS: South and West Asia,South and West Asia
+UIS: Sub-Saharan Africa,Sub-Saharan Africa
+UIS: World,World
+UNESCO: SIDS,SIDS
+UNICEF: Africa,Africa
+UNICEF: All UNICEF Countries,All UNICEF Countries
+UNICEF: Association of South East Asian Nations (ASEAN),Association of South East Asian Nations (ASEAN)
+UNICEF: Central and Eastern Europe/Commonwealth of Independent States,Central and Eastern Europe/Commonwealth of Independent States
+UNICEF: East Asia and Pacific,East Asia and Pacific
+UNICEF: East Asia and the Pacific Programme Countries,East Asia and the Pacific Programme Countries
+UNICEF: Eastern Europe and Central Asia,Eastern Europe and Central Asia
+UNICEF: Eastern and Southern Africa,Eastern and Southern Africa
+UNICEF: Economic Community of Central African States (ECCAS),Economic Community of Central African States (ECCAS)
+UNICEF: Economic Community of West African States (ECOWAS),Economic Community of West African States (ECOWAS)
+UNICEF: Europe and Central Asia,Europe and Central Asia
+UNICEF: Europe and Central Asia Programme Countries,Europe and Central Asia Programme Countries
+UNICEF: Gulf Area,Gulf Area
+UNICEF: Latin America and Caribbean,Latin America and Caribbean
+UNICEF: Middle East and North Africa,Middle East and North Africa
+UNICEF: Middle East and North Africa Programme Countries,Middle East and North Africa Programme Countries
+UNICEF: North America,North America
+UNICEF: South Asia,South Asia
+UNICEF: Sub-Saharan Africa,Sub-Saharan Africa
+UNICEF: West and Central Africa,West and Central Africa
+UNICEF: Western Balkans,Western Balkans
+UNICEF: Western Europe,Western Europe
+UNICEF: World,World
+WB: Africa Eastern and Southern,Africa Eastern and Southern
+WB: Africa Western and Central,Africa Western and Central
+WB: Arab World,Arab World
+WB: Caribbean small states,Caribbean small states
+WB: Central Europe and the Baltics,Central Europe and the Baltics
+WB: Early-demographic dividend,Early-demographic dividend
+WB: East Asia & Pacific,East Asia & Pacific
+WB: East Asia & Pacific (IDA & IBRD),East Asia & Pacific (IDA & IBRD)
+WB: East Asia & Pacific (excluding high income),East Asia & Pacific (excluding high income)
+WB: Euro area,Euro area
+WB: Europe & Central Asia,Europe & Central Asia
+WB: Europe & Central Asia (IDA & IBRD),Europe & Central Asia (IDA & IBRD)
+WB: Europe & Central Asia (excluding high income),Europe & Central Asia (excluding high income)
+WB: European Union,European Union
+WB: FY23 IDA & IBRD countries classified as fragile situations,FY23 IDA & IBRD countries classified as fragile situations
+WB: FY23 IDA countries classified as fragile situations,FY23 IDA countries classified as fragile situations
+WB: Fragile and conflict affected situations,Fragile and conflict affected situations
+WB: Global Partnership for Education (July 2019),Global Partnership for Education (July 2019)
+WB: Heavily Indebted Poor Countries (HIPC),Heavily Indebted Poor Countries (HIPC)
+WB: High income (July 2025),High income (July 2025)
+WB: IBRD only,IBRD only
+WB: IDA & IBRD total,IDA & IBRD total
+WB: IDA blend,IDA blend
+WB: IDA only,IDA only
+WB: IDA total,IDA total
+WB: Late-demographic dividend,Late-demographic dividend
+WB: Latin America & Caribbean,Latin America & Caribbean
+WB: Latin America & Caribbean (IDA & IBRD),Latin America & Caribbean (IDA & IBRD)
+WB: Latin America & Caribbean (excluding high income),Latin America & Caribbean (excluding high income)
+WB: Least developed countries: UN classification,Least developed countries: UN classification
+WB: Low & middle income (July 2025),Low & middle income (July 2025)
+WB: Low income (July 2025),Low income (July 2025)
+WB: Lower middle income (July 2025),Lower middle income (July 2025)
+WB: Middle East & North Africa (IDA & IBRD),Middle East & North Africa (IDA & IBRD)
+WB: Middle East & North Africa (excluding high income),Middle East & North Africa (excluding high income)
+"WB: Middle East & North Africa, Afghanistan, Pakistan","Middle East & North Africa, Afghanistan, Pakistan"
+WB: Middle income (July 2025),Middle income (July 2025)
+WB: North America,North America
+WB: OECD members,OECD members
+WB: Other small states,Other small states
+WB: Pacific island small states,Pacific island small states
+WB: Post-demographic dividend,Post-demographic dividend
+WB: Pre-demographic dividend,Pre-demographic dividend
+WB: Small states,Small states
+WB: South Asia,South Asia
+WB: South Asia (IDA & IBRD),South Asia (IDA & IBRD)
+WB: Sub-Saharan Africa,Sub-Saharan Africa
+WB: Sub-Saharan Africa (IDA & IBRD),Sub-Saharan Africa (IDA & IBRD)
+WB: Sub-Saharan Africa (excluding high income),Sub-Saharan Africa (excluding high income)
+WB: Upper middle income (July 2025),Upper middle income (July 2025)
+WB: World,World

@@ -1,0 +1,5 @@
+subject,question_count,matched_personas_per_question,other_personas_per_question,matched_accuracy,other_accuracy,matched_question_count,other_question_count,matched_answer_count,other_answer_count
+computer_science,10,30,60,0.6366666666666667,0.365,10,10,300,600
+economics_business,10,30,60,0.62,0.4083333333333333,10,10,300,600
+medicine_health,10,30,60,0.8200000000000001,0.3566666666666667,10,10,300,600
+overall,30,30,60,0.6922222222222222,0.37666666666666665,30,30,900,1800
